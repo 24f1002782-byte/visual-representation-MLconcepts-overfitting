@@ -1,0 +1,6 @@
+{
+"prompt": "A hyper-realistic photograph of a student sitting at a desk under a warm desk lamp, surrounded by torn and crumpled exam papers, intensely memorizing answers from one sheet while a different test paper lies in front of them marked with incorrect answers, dark moody lighting, cinematic composition, shallow depth of field, no text, no labels",
+"model": "Nano Banana 2 (OpenArt)",
+"concept": "overfitting",
+"metaphor": "A student memorizes answers from one exam sheet perfectly but fails a different test, representing a model that learns training data but cannot generalize."
+}
